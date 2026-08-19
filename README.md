@@ -20,7 +20,7 @@
 **Интеграции:** API, файлы, автообновление, семантические модели<br>
 **Аналитика и документация:** ТЗ, инструкции, регламенты<br>
 **Инструменты:** Excel, Google Sheets, Figma<br>
-AI-инструменты<br><br>
+Работаю с AI-инструменты<br><br>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="sql" width="40" height="40"/>&nbsp;
 <img src="https://maps-for-excel.com/wp-content/uploads/2017/03/power-bi-animated-800x250.gif" title="powerBI" width="145" height="40"/>&nbsp;
