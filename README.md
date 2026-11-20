@@ -23,8 +23,8 @@
 Работаю с AI-инструментами<br><br>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="sql" width="40" height="40"/>&nbsp;
-<img src="https://maps-for-excel.com/wp-content/uploads/2017/03/power-bi-animated-800x250.gif" title="powerBI" width="145" height="40"/>&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/DAX-logo.svg/1280px-DAX-logo.svg.png" title="dax" width="98" height="40"/>&nbsp;
+<img src="https://samara.edu-tritec.ru/wp-content/uploads/sites/9/2023/02/ms_power-bi.png" title="powerBI" width="54" height="40"/>&nbsp;
+<img src="https://financnenoviny.com/wp-content/uploads/2025/04/DAX-logo.svg_.png" title="dax" width="98" height="40"/>&nbsp;
 <img src="https://assets.asana.biz/transform/ba9b63a3-f255-4088-b5fe-14ab4628f50b/logo-app-figma" title="powerBI" width="40" height="40"/>&nbsp;
 <img src="https://1.bp.blogspot.com/-j9obKaTAIFw/X2wWtmN0GmI/AAAAAAABGKQ/4xp2DEp3Dt8qc_wu-esmzTvEId8O9e4LACLcBGAsYHQ/w1200-h630-p-k-no-nu/Data%2BWarehousing%2BAdopts%2Bthe%2BPrinciples%2Bof%2BFederalism.jpg" title="ETL" width="110" height="50"/>&nbsp;
 <img src="https://i.pinimg.com/736x/27/45/30/2745305c9702bceee2525cc24e1d00c2.jpg" title="sql" width="74" height="42"/>&nbsp;
